@@ -1,0 +1,11 @@
+{
+  "name": "icd11-options-importing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Import ICD-11 options into DHIS2 in chunks",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "import": "node import-options.js",
+    "validate": "node import-options.js --dry-run"
+  }
+}

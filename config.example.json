@@ -1,0 +1,12 @@
+{
+  "baseUrl": "https://your-dhis2-instance.org",
+  "username": "admin",
+  "password": "district",
+  "chunkSize": 200,
+  "concurrency": 3,
+  "file": "icd11_options.json",
+  "importStrategy": "CREATE_AND_UPDATE",
+  "maxRetries": 3,
+  "requestTimeoutMs": 600000,
+  "logDir": "logs"
+}
